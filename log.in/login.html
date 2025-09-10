@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+    Name:<input type ="text"><br><br>
+    gmail:<input type="text"><br/><br>
+    mobile no:<input type="number"><br/><br>
+    password:
+    <input type="password" id="password"><br>
+    <input type="checkbox"
+    oneclick="togglepassword()">show password <br><br>
+    <label>gender:</label><input type="radio" Name="gender" value="male">male <br>
+                  <input type="radio" Name="gender" value="female">female <br>
+    
+    DOB:<input type="date"><br><br>
+    file:<input type="file"><br>
+     
+   <label>address;</label><textarea row="3" cols="30"></textarea><br><br>
+   <input type="submit"><br><br>
+    </form>
+    <script>
+        function togglepassword(){
+            var pwd =document.getElementById("password");
+            if (pwd.type=="password"){
+     pwd.type="text";
+    }  else{
+        pwd.type="password";
+     }   }
+    </script>
+    
+</body>
+</html>

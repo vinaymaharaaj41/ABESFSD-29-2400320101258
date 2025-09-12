@@ -4,15 +4,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Document</title> <style>
+        body {
+  background-color: #000; /* Black background */
+  color: rgb(210, 212, 212); /* Red text */
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+form {
+  background-color: #221616; /* Darker form background */
+  border: 2px solid rgb(225, 216, 216);
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+input[type="file"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  background-color: #eceaea;
+  color: rgb(53, 34, 34);
+  border: 1px solid rgb(157, 141, 141);
+  border-radius: 4px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: rgb(27, 12, 99);
+}
+
+input[type="submit"] {
+  background-color: rgb(72, 18, 102);
+  color: #d1c8c8;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+input[type="submit"]:hover {
+  background-color: rgb(16, 16, 21);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+    </style>
 </head>
+<h1> Student Registration form</h1>
 <body>
-    <form action="">
-    Name:<input type ="text"><br><br>
-    gmail:<input type="text"><br/><br>
-    mobile no:<input type="number"><br/><br>
+    <form action="action.html">
+    Name:<input type ="text"placeholder ="enter your name" required><br><br>
+    Gmail:<input type="text"placeholder="enter your gmail"required><br/><br>
+    mobile no:<input type="number"placeholder="enter your number"required><br/><br>
     password:
-    <input type="password" id="password"><br>
+    <input type="password" id="password"placeholder="enter password"required><br>
     <input type="checkbox"
     oneclick="togglepassword()">show password <br><br>
     <label>gender:</label><input type="radio" Name="gender" value="male">male <br>
@@ -21,18 +86,16 @@
     DOB:<input type="date"><br><br>
     file:<input type="file"><br>
      
-   <label>address;</label><textarea row="3" cols="30"></textarea><br><br>
-   <input type="submit"><br><br>
+   <label>address;</label><textarea row="3" cols="30"></textarea><br>
+   
+   <label for="course">course:</label>
+   <select >
+    <option >html</option>
+    <option > css</option>
+    <option>java</option><br><br>
+    <input type="submit"><br>
+   </select>
     </form>
-    <script>
-        function togglepassword(){
-            var pwd =document.getElementById("password");
-            if (pwd.type=="password"){
-     pwd.type="text";
-    }  else{
-        pwd.type="password";
-     }   }
-    </script>
     
 </body>
 </html>
